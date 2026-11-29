@@ -207,7 +207,7 @@ server.registerTool(
       "Find US companies that just raised private funding, from SEC Form D notices read directly from SEC EDGAR. Filter by filing window (filed_within_days, or date_from and date_to), states, Form D industry_groups, name_keywords, and min_amount_usd. Funds, SPVs, and real estate projects are dropped by default. Returns one row per round: company_name, company_domain with domain_confidence (kept only when the company's own homepage names it), filing_date, first_sale_date, amount_sold_usd, amount_offered_usd, security_types (equity, debt, SAFE), investor_count, industry_group, entity_type, year_of_incorporation, street, city, state, zip_code, issuer_phone, related_persons (executives and directors with roles), cik, accession, and filing_url. A Form D names no round label and no investors; round_label and press_url come only from a matching headline with include_press. When nothing matches, one free no_results row says why; bad input returns one free input_invalid row. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per round row returned plus a run start.",
     annotations: {
       title: "Find recent funding rounds",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
