@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-recent-funding-rounds-feed"
+        "@mambalabsdev/mcp-recent-funding-rounds-feed@1.0.2"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
