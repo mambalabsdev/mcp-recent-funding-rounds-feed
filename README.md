@@ -91,6 +91,7 @@ Every buyer facing input of the actor, unchanged. Omitted inputs take the actor'
 | `include_amendments` | string | Also return Form D/A amendments. Default false. |
 | `resolve_domains` | string | Find each company's domain and keep it only when its homepage names the company. No extra charge. Default true. |
 | `include_press` | string | Add a matching funding headline for the 50 largest rounds through the Mamba Labs News and Media Mention Monitor, which bills its own article events (up to 100 a run) to your Apify account. Default false. |
+| `include_filing_history` | string | true or false (default). true adds the issuer's Form D history from EDGAR: form_d_filings_count, first_form_d_date, previous_accession, previous_filing_date, and amount_sold_change_usd on an amendment. No extra charge. |
 | `max_rounds` | string | Round rows per run, newest filing first, up to 2000. Each round row is billed. Default 100. |
 | `only_new` | string | Skip rounds an earlier run with the same state_key returned. Default false. |
 | `state_key` | string | Names the seen list for only_new. |

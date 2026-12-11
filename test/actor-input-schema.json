@@ -134,6 +134,13 @@
         "description": "Look up funding headlines for the 50 largest rounds in the run with the Mamba Labs News and Media Mention Monitor and add the round label and article. That actor charges its own article events (up to 100 articles a run) to your account; this actor charges nothing extra. Off by default.",
         "default": "false"
       },
+      "include_filing_history": {
+        "title": "Include filing history",
+        "type": "string",
+        "description": "true or false (default). true reads each issuer's EDGAR filing list once and adds how many Form D filings it has made, its first Form D date, the filing just before this one, and for an amendment the change in amount sold. One or two extra SEC requests per company, no extra charge.",
+        "editor": "textfield",
+        "default": "false"
+      },
       "max_rounds": {
         "title": "Max rounds",
         "type": "string",
