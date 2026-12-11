@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Recent Funding Rounds Feed actor on Apify. Give it a filing window and filters such as state, industry, and minimum size. Each run reads SEC Form D notices from SEC EDGAR and returns one row per new private funding round.
 
+![Recent Funding Rounds Feed output sample](docs/screenshots/recent-funding-rounds-feed.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
